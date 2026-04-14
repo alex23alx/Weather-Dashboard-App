@@ -1,2 +1,6 @@
-# Weather-Dashboard-App
-Developed a multi-page dashboard that uses JavaScript's Fetch API to asynchronously retrieve and parse            data from a local JSON file, dynamically updating the DOM to display weather metrics for a user input city. Successfully implemented the core functionality for data fetching and display across multiple pages.
+## Weather-Dashboard-App
+I developed a web application structured into organized HTML, CSS, and JavaScript files. I utilized JavaScript to fetch data from a JSON file and displayed it dynamically. I also implemented CSS styles that adjust based on the user's input location, including background images, icon colors, and page appearance, reflecting the weather conditions.
+
+## Preview
+![Weather-Dashboard-App](screenshot1.jpeg)
+![Weather-Dashboard-App](screenshot2.jpeg)
