@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Info</title>
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body style="background-color: #e1e284;">
+    <div id="weather-container">
+        <h2>Weather Info</h2>
+
+        <h3 id="city-name">City Name</h3>
+
+        
+        <div id="weather-details">
+
+            <div class="weather-item">
+                <h4>Temperature</h4>
+                <img id="temp-icon" src="icons/temp-icon.svg" alt="temp Icon" width="120" height="120" />
+                <p id="temperatureCelsius">Temperature: </p>
+                <button id="toggleTemp">Switch to °F</button> 
+            </div>
+        </div>
+
+        
+        <div class="navbar">
+            <a href="index.html">
+                <button class="nav-button">Back to Home</button>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+         window.onload = function() {
+            const cityData = JSON.parse(localStorage.getItem("cityData"));
+            
+            if (cityData) {
+                document.getElementById("city-name").innerText = `Weather Info for: ${cityData.cityName}`;
+                
+                let tempC = cityData.temperatureCelsius;
+                let isCelsius = true;
+                const tempElement = document.getElementById("temperatureCelsius");
+                const toggleButton = document.getElementById("toggleTemp");
+
+                tempElement.innerText = `Temperature: ${tempC}°C`; 
+
+                toggleButton.addEventListener("click", function() {  
+                    if (isCelsius) {
+                        let tempF = (tempC * 9/5) + 32;
+                        tempElement.innerText = `Temperature: ${tempF.toFixed(1)}°F`;
+                        toggleButton.innerText = "Switch to °C";
+                    } else {
+                        tempElement.innerText = `Temperature: ${tempC}°C`;
+                        toggleButton.innerText = "Switch to °F";
+                    }
+                    isCelsius = !isCelsius;
+                });
+            } else {
+                document.getElementById("city-name").innerText = "No weather data found. Please go back and search again.";
+            }
+        };
+    </script>
+</body>
+</html>

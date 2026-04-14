@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Info</title>
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body style="background-color: #a1c5df;">
+    <div id="weather-container">
+        <h2>Weather Info</h2>
+
+        <h3 id="city-name">City Name</h3>
+
+        
+        <div id="weather-details">
+
+            <div class="weather-item">
+                <h4>Humidity</h4>
+                <img id="humid-icon" src="icons/humid-icon.svg" alt="Humidity Icon" width="120" height="120" />
+                <p id="humidity">Humidity: --%</p>
+            </div>
+        </div>
+
+        
+        <div class="navbar">
+            <a href="index.html">
+                <button class="nav-button">Back to Home</button>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+         window.onload = function() {
+            const cityData = JSON.parse(localStorage.getItem("cityData"));
+            
+            if (cityData) {
+                document.getElementById("city-name").innerText = `Weather Info for: ${cityData.cityName}`;
+                document.getElementById("humidity").innerText = `Humidity: ${cityData.humidity} `;
+            } else {
+                document.getElementById("city-name").innerText = "No weather data found. Please go back and search again.";
+            }
+        };
+    </script>
+</body>
+</html>

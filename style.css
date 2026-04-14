@@ -1,0 +1,77 @@
+body {
+    background: #a1dfd1de;
+    font-family: 'Muli', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#weather-container {
+    background: rgba(255, 255, 255, 0.3); 
+    max-width: 600px; 
+    width: 100%; 
+    padding: 30px; 
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    box-sizing: border-box; 
+}
+
+svg {
+    width: 50px;
+    height: 50px;
+}
+
+h2 {
+    font-size: 36px; 
+    margin-bottom: 20px; 
+    color: #333; 
+}
+
+#city {
+    width: 60%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 15px 30px; 
+    font-size: 18px; 
+    border-radius: 5px;
+    background-color: #6aaad2;
+    color: white;
+    cursor: pointer;
+    border: none;
+    width: auto; 
+}
+
+button:hover {
+    background-color: #5a95c3; 
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.nav-button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #6aaad2;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.nav-button:hover {
+    background-color: #5a95c3; 
+}
